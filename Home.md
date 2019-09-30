@@ -10,6 +10,15 @@ In addition, there is a [simple script](https://github.com/rob006-software/flaru
 
 Currently there are no detailed instructions for that. If you want to maintain language pack using collective, or you noticed that some extension is missing, please open a [new issue](https://github.com/rob006-software/flarum-translations/issues/new) or [ask on Forum](https://discuss.flarum.org/d/20807-simplify-translation-process-with-weblate).
 
+## I'm a language pack maintainer - why should I bother this project?
+
+1. Because it is easier to translate using Weblate GUI than editing YAML directly. You will have easy access to source string, and some additional information, like similar translations in other places ([screen](https://i.rob006.net/e2f447a5.png)). Zend mode will allow for fast translation without unnecessary distractions ([screen](https://i.rob006.net/df3c0aae.png)).
+2. Weblate has automatic checks that detect basic inconsistencies between source and translation ([screen](https://i.rob006.net/b195cac3.png)).
+3. Weblate features: comments, screens, suggestions, voting, summaries, advanced searching, and [many more](https://weblate.org/features/).
+4. Engage the community - translating using Weblate GUI is much easier than editing file via GitHub. Some issues or missing translations can be fixed directly by users - less work for you ;).
+5. No need to monitor extensions for new strings or translations changes. New strings for translation will be automatically detected and you will get an email notification about new things to translate. If the original string was changed, it will be marked as "Needs editing" with change diff, which should help you adjust your translation ([screen](https://i.rob006.net/df37cf25.png)). Even less work four you! :)
+6. Badges for indicating the status of translation ([screen](https://i.rob006.net/eb7a2b18.png)).
+
 
 ***
 
