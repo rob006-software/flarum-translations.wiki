@@ -18,6 +18,7 @@ Currently there are no detailed instructions for that. If you want to maintain l
 4. Engage the community - translating using Weblate GUI is much easier than editing file via GitHub. Some issues or missing translations can be fixed directly by users - less work for you ;).
 5. No need to monitor extensions for new strings or translations changes. New strings for translation will be automatically detected and you will get an email notification about new things to translate. If the original string was changed, it will be marked as "Needs editing" with change diff, which should help you adjust your translation ([screen](https://i.rob006.net/df37cf25.png)). Even less work four you! :)
 6. Badges for indicating the status of translation ([screen](https://i.rob006.net/eb7a2b18.png)).
+7. Untranslated strings will fallback to original source - English text will be displayed instead of unreadable placeholders (see [this bug](https://github.com/flarum/core/issues/1774)).
 
 
 ***
