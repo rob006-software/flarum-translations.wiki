@@ -6,6 +6,10 @@ In addition, there is a [simple script](https://github.com/rob006-software/flaru
 1. Fetches new translation strings from extensions - this automatically detects new strings for translate and changes of existing translations.
 2. Exports data from this repository to language pack extensions. In this way translations made by Weblate may be exported to any extension and be installed and used in Flarum. [Polish language pack](https://github.com/rob006-software/flarum-lang-polish) may be an example.
 
+## How to add missing language/extension?
+
+Currently there are no detailed instructions for that. If you want to maintain language pack using collective, or you noticed that some extension is missing, please open a [new issue](https://github.com/rob006-software/flarum-translations/issues/new) or [ask on Forum](https://discuss.flarum.org/d/20807-simplify-translation-process-with-weblate).
+
 
 ***
 
