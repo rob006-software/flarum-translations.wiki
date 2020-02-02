@@ -18,6 +18,8 @@ Currently there are no detailed instructions for that. If you want to maintain l
 4. Engage the community - translating using Weblate GUI is much easier than editing file via GitHub. Some issues or missing translations can be fixed directly by users - less work for you ;).
 5. No need to monitor extensions for new strings or translations changes. New strings for translation will be automatically detected and you will get an email notification about new things to translate. If the original string was changed, it will be marked as "Needs editing" with change diff, which should help you adjust your translation ([screen](https://i.rob006.net/df37cf25.png)). Even less work four you! :)
 6. Badges for indicating the status of translation ([screen](https://i.rob006.net/eb7a2b18.png)).
+7. Helper command for generating releases for language pack. It generates changelog entry, publishes release (following semver) on GitHub and generates an announcement for forum discussion. See example for Polish language pack: [template](https://github.com/rob006-software/flarum-translations-builder/blob/master/components/release/PolishReleaseGenerator.php), [changelog](https://github.com/rob006-software/flarum-lang-polish/blob/master/CHANGELOG.md), [release](https://github.com/rob006-software/flarum-lang-polish/releases), and [discussion on the forum](https://discuss.flarum.org/d/18134-polish-language-pack/58).
+8. Simple summary with list of extensions ordered by number of monthly installs - it should help to decide which extensions are the most popular and should be translated first ([example for Polish](https://github.com/rob006-software/flarum-translations/blob/master/status/pl.md)).
 
 
 ***
