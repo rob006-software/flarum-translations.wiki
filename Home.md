@@ -6,6 +6,17 @@ In addition, there is a [simple script](https://github.com/rob006-software/flaru
 1. Fetches new translation strings from extensions - this automatically detects new strings for translate and changes of existing translations.
 2. Exports data from this repository to language pack extensions. In this way translations made by Weblate may be exported to any extension and be installed and used in Flarum. [Polish language pack](https://github.com/rob006-software/flarum-lang-polish) may be an example.
 
+## How long does it take for the text translated in Weblate to appear in the language pack?
+
+It is two-step process:
+
+1. First Weblate needs to commit translations to [main repository](https://github.com/rob006-software/flarum-translations). In order to reduce number of commits, Weblate delays actual commit for about an hour. If you're language pack maintainer, you can force commit immediately using Manage -> Commit option in component summary ([screen](https://i.rob006.net/a5ff9449.png)).
+2. In second step translations are exported from main repository to particular language pack. This is handled by cron job run every 10 minutes. So at worst case it can take up to 10 minutes to update language pack after Weblate commits changes to main repository.
+
+**TL;DR**: It should take no more than 70 minutes, but as a language pack maintainer you can easily reduce this time to less than 10 minutes.
+
+> Note that this will export translations to branch, so `composer update me/my-language-pack` may not install these latest changes (by default Composer installs only stable releases from tags). You may need use something like `composer requite me/my-language-pack:dev-master` in order to force installing version from branch, or create a tag (you can only do this as a owner of language pack repository).
+
 ## How to add missing language/extension?
 
 Currently there are no detailed instructions for that. If you want to maintain language pack using collective, or you noticed that some extension is missing, please open a [new issue](https://github.com/rob006-software/flarum-translations/issues/new) or [ask on Forum](https://discuss.flarum.org/d/20807-simplify-translation-process-with-weblate).
