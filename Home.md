@@ -17,13 +17,17 @@ It is two-step process:
 
 > Note that this will export translations to branch, so `composer update me/my-language-pack` may not install these latest changes (by default Composer installs only stable releases from tags). You may need use something like `composer requite me/my-language-pack:dev-master` in order to force installing version from branch, or create a tag (you can only do this as a owner of language pack repository).
 
-## How to add missing language/extension?
+## How to add missing language?
 
-Currently there are no detailed instructions for that. If you want to maintain language pack using collective, or you noticed that some extension is missing, please open a [new issue](https://github.com/rob006-software/flarum-translations/issues/new) or [ask on Forum](https://discuss.flarum.org/d/20807-simplify-translation-process-with-weblate).
+If you're maintainer of existing language pack and want to use Weblate, [[follow these instructions|How-to-start]] to setup Weblate integration with your package. If you don't have your own language pack, you should probably [search for existing one](https://packagist.org/?query=flarum) and contact with maintainer - it is better to join forces to create one complete language pack that create multiple concurrent packages. But if this fails, you may need to create your own language pack.
+
+## How to add missing extension?
+
+Extensions are detected by bot every 6 hours. If you notice that some extensions is missing, check list of [pending pull requests](https://github.com/rob006-software/flarum-translations/pulls?q=label%3Aext-pending) - in order avoid adding every single personal fork registered on Packagist, extensions are added after exceeding the threshold for the number of installations (or after announcing on [Discuss](https://discuss.flarum.org/t/extensions)). If you want to use and translate pending extension, add a comment in respective pull request, this will speed up the process. If there is no pull request for this extensions, [create an issue](https://github.com/rob006-software/flarum-translations/issues/new) about - there may be some technical nuances that may prevent automatic detection by bot. Note that only last two releases of Flarum are supported, so if extension is not compatible with recent version of Flarum, it will not be added to this repository.
 
 ## I'm a language pack maintainer - why should I bother this project?
 
-1. Because it is easier to translate using Weblate GUI than editing YAML directly. You will have easy access to source string, and some additional information, like similar translations in other places ([screen](https://i.rob006.net/e2f447a5.png)). Zend mode will allow for fast translation without unnecessary distractions ([screen](https://i.rob006.net/df3c0aae.png)).
+1. Because it is easier to translate using Weblate GUI than editing YAML directly. You will have easy access to source string, and some additional information, like similar translations in other places ([screen](https://i.rob006.net/e2f447a5.png)). Zen mode will allow for fast translation without unnecessary distractions ([screen](https://i.rob006.net/df3c0aae.png)).
 2. Weblate has automatic checks that detect basic inconsistencies between source and translation ([screen](https://i.rob006.net/b195cac3.png)).
 3. Weblate features: comments, screens, suggestions, voting, summaries, advanced searching, and [many more](https://weblate.org/features/).
 4. Engage the community - translating using Weblate GUI is much easier than editing file via GitHub. Some issues or missing translations can be fixed directly by users - less work for you ;).
