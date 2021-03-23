@@ -36,6 +36,10 @@ Extensions are detected by bot every 6 hours. If you notice that some extensions
 7. Helper command for generating releases for language pack. It generates changelog entry, publishes release (following semver) on GitHub and generates an announcement for forum discussion. See example for Polish language pack: [template](https://github.com/rob006-software/flarum-translations-builder/blob/master/components/release/PolishReleaseGenerator.php), [changelog](https://github.com/rob006-software/flarum-lang-polish/blob/master/CHANGELOG.md), [release](https://github.com/rob006-software/flarum-lang-polish/releases), and [discussion on the forum](https://discuss.flarum.org/d/18134-polish-language-pack/58).
 8. Simple summary with list of extensions ordered by number of monthly installs - it should help to decide which extensions are the most popular and should be translated first ([example for Polish](https://rob006-software.github.io/flarum-translations/status/pl.html)).
 
+## Why my translations made through Weblate are not recognized by GitHub as mine?
+
+GitHub recognizes commit ownership based on email address specified in commit. Each commit has name and email of commit author, and translations made through Weblate will generate commits with name and email you specified during registration at https://weblate.rob006.net/. You can change them in [account settings](https://weblate.rob006.net/accounts/profile/#account) to match email used in GitHub. But since GitHub allows to associate multiple email addresses with your account, it may be easier to add additional email address to your GitHub account. You can do this in [email settings](https://github.com/settings/emails) section of your GitHub account settings.
+
 
 ***
 
