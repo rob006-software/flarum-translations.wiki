@@ -27,14 +27,7 @@ Extensions are detected by bot every 6 hours. If you notice that some extensions
 
 ## I'm a language pack maintainer - why should I bother this project?
 
-1. Because it is easier to translate using Weblate GUI than editing YAML directly. You will have easy access to source string, and some additional information, like similar translations in other places ([screen](https://i.rob006.net/e2f447a5.png)). Zen mode will allow for fast translation without unnecessary distractions ([screen](https://i.rob006.net/df3c0aae.png)).
-2. Weblate has automatic checks that detect basic inconsistencies between source and translation ([screen](https://i.rob006.net/b195cac3.png)).
-3. Weblate features: comments, screens, suggestions, voting, summaries, advanced searching, and [many more](https://weblate.org/features/).
-4. Engage the community - translating using Weblate GUI is much easier than editing file via GitHub. Some issues or missing translations can be fixed directly by users - less work for you ;).
-5. No need to monitor extensions for new strings or translations changes. New strings for translation will be automatically detected and you will get an email notification about new things to translate. If the original string was changed, it will be marked as "Needs editing" with change diff, which should help you adjust your translation ([screen](https://i.rob006.net/df37cf25.png)). Even less work four you! :)
-6. Badges for indicating the status of translation ([screen](https://i.rob006.net/eb7a2b18.png)).
-7. Helper command for generating releases for language pack. It generates changelog entry, publishes release (following semver) on GitHub and generates an announcement for forum discussion. See example for Polish language pack: [template](https://github.com/rob006-software/flarum-translations-builder/blob/master/components/release/PolishReleaseGenerator.php), [changelog](https://github.com/rob006-software/flarum-lang-polish/blob/master/CHANGELOG.md), [release](https://github.com/rob006-software/flarum-lang-polish/releases), and [discussion on the forum](https://discuss.flarum.org/d/18134-polish-language-pack/58).
-8. Simple summary with list of extensions ordered by number of monthly installs - it should help to decide which extensions are the most popular and should be translated first ([example for Polish](https://rob006-software.github.io/flarum-translations/status/pl.html)).
+There is [[separate page|Features]] with list of benefits of using this project for your language pack. But in short, it provides simpler interface and automatically detects new phrases to translate, by monitoring changes in translations. You may focus more on translation and less on maintenance.
 
 ## Why my translations made through Weblate are not recognized by GitHub as mine?
 
