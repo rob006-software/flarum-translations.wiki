@@ -42,8 +42,8 @@ Few hints that may help you manage your translations:
    ```markdown
    | Component | Status |
    | --- | --- |
-   | [Core](https://github.com/flarum/core) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/core/) |
-   | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/validation/) |
+   | [Core](https://github.com/flarum/core) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/core/pl/) |
+   | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/validation/pl/) |
    ```
 
 5. Weblate tries to group translations of one component in single commit, to avoid spamming commits for every single change. In order to do this, it waits about an hour before it commits your work to main repository. While in most cases this is not a big problem, if you want to make few adjustments and quickly tag new release, one hour is a long time. As a Language Pack Maintainer you can manually trigger commit using "Manage" -> "Commit" option in view of particular component. Use this option if you're in hurry and want o quickly commit translations for  specific component.
