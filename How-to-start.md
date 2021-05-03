@@ -1,6 +1,6 @@
 In order to integrate your language pack with Weblate, you need to follow 3 steps:
 
-1. Open an [issue](https://github.com/rob006-software/flarum-translations/issues/new) with link to your language pack repository and language name. If there are no problems, your language will be added to the [list of supported languages](https://weblate.rob006.net/projects/flarum/#languages) and existing translations will be imported to Weblate, so that you don't have to translated them again. 
+1. Open an [issue](https://github.com/rob006-software/flarum-translations/issues/new) with link to your language pack repository and language name. If you don't have language pack yet, you can create it using [this template](https://github.com/rob006-software/flarum-lang-template). If there are no problems, your language will be added to the [list of supported languages](https://weblate.rob006.net/projects/flarum/#languages) and existing translations will be imported to Weblate, so that you don't have to translated them again. 
 
 2. Create an account on https://weblate.rob006.net/ and share your username in issue from step 1. - you will get the Language Pack Maintainer permissions which allows you to moderate translations.
 
