@@ -1,14 +1,4 @@
-In order to integrate your language pack with Weblate, you need to follow 3 steps:
-
-1. Open an [issue](https://github.com/rob006-software/flarum-translations/issues/new) with link to your language pack repository and language name. If you don't have language pack yet, you can create it using [this template](https://github.com/rob006-software/flarum-lang-template). If there are no problems, your language will be added to the [list of supported languages](https://weblate.rob006.net/projects/flarum/#languages) and existing translations will be imported to Weblate, so that you don't have to translated them again. 
-
-2. Create an account on https://weblate.rob006.net/ and share your username in issue from step 1. - you will get the Language Pack Maintainer permissions which allows you to moderate translations.
-
-3. Grant write permissions in your language pack repository for [robbot006](https://github.com/robbot006) user - this is required for exporting translations from Weblate to your repository. You can do this in "Settings" -> "Manage access" options in your repository (you can also append `/settings/access` to URL of your repository, for example https://github.com/me/my-repository/settings/access).
-
-   [![Permissions example](https://i.rob006.net/d67faf38.png)](https://i.rob006.net/d67faf38.png)
-
-That's it! It may take day or two until your request will be processed, but after this you should find your language at https://weblate.rob006.net/projects/flarum/#languages and be able to translate extensions using Weblate interface. Translations will be exported to your language pack repository, so all you need to do in your GitHub repository is to tag new releases.
+If you want to maintain new language pack or integrate existing language pack with Weblate, please open an issue [here](https://github.com/rob006-software/flarum-translations/issues) and share your username used on [Weblate](https://weblate.rob006.net/). Each inquiry is handled individually, but usually within ~24 hours existing translations are imported to Weblate, and after this you should find your language at https://weblate.rob006.net/projects/flarum/#languages and be able to translate extensions using Weblate interface. Translations will be exported to your language pack repository, so all you need to do in GitHub repository is to tag new releases.
 
 ## What's next
 
