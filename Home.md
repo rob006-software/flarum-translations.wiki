@@ -15,11 +15,13 @@ It is two-step process:
 
 **TL;DR**: It should take no more than 70 minutes, but as a language pack maintainer you can easily reduce this time to less than 10 minutes.
 
-> Note that this will export translations to branch, so `composer update me/my-language-pack` may not install these latest changes (by default Composer installs only stable releases from tags). You may need use something like `composer requite me/my-language-pack:dev-master` in order to force installing version from branch, or create a tag (you can only do this as a owner of language pack repository).
+> Note that this will export translations to branch, so `composer update flarum-lang/languagename` may not install these latest changes (by default Composer installs only stable releases from tags). You may need use something like `composer requite flarum-lang/languagename:dev-master` in order to force installing version from branch, or create a tag (you can only do this as a owner of language pack repository).
 
 ## How to add missing language?
 
-If you're maintainer of existing language pack and want to use Weblate, [[follow these instructions|How-to-start]] to setup Weblate integration with your package. If you don't have your own language pack, you should probably [search for existing one](https://packagist.org/?query=flarum) and contact with maintainer - it is better to join forces to create one complete language pack that create multiple concurrent packages. But if this fails, you may need to create your own language pack.
+If your language is missing, please open an issue [here](https://github.com/rob006-software/flarum-translations/issues).
+
+If you're maintainer of existing language pack and want to use Weblate, your language pack can be integrated with Weblate (all existing translations will be imported). But note that since March 2022, we do not accept new language packs outside of [flarum-lang](https://github.com/flarum-lang), so you may need to transfer your repository to this org. In any case, you can open an issue [here](https://github.com/rob006-software/flarum-translations/issues) to discuss the details.
 
 ## How to add missing extension?
 
